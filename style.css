@@ -1,0 +1,503 @@
+/* Global */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  color: #333;
+  background-color: #f9f9f9;
+}
+
+h1, h2 {
+  color: #0099cc;
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 20px;
+}
+
+/* Header */
+header {
+  background-color: #0099cc;
+  color: white;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  margin: auto;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.6rem;
+  letter-spacing: 1px;
+  color: white;
+  font-family: 'Playfair Display', serif;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #ffb400;
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  height: 85vh;
+  overflow: hidden;
+}
+
+.glide__slide img {
+  width: 100%;
+  height: 85vh;
+  object-fit: cover;
+  filter: brightness(65%); /* darker to make text pop */
+  transition: filter 0.3s ease;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.3));
+  z-index: 1;
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #fff;
+  z-index: 2;
+  text-shadow: 0 4px 12px rgba(0, 0, 0, 0.8);
+  width: 90%;
+  max-width: 800px;
+  line-height: 1.4;
+}
+
+.hero-text h2 {
+  font-size: 3.6rem; /* increased for elegance */
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #ffffff;
+}
+
+.hero-text p {
+  font-size: 1.25rem; /* slightly bigger for readability */
+  margin-bottom: 30px;
+  color: #f3f3f3;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 32px;
+  background-color: #ffb400;
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: 600;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+
+.btn:hover {
+  background-color: #e0a000;
+  transform: scale(1.08);
+}
+
+/* About Section */
+.about {
+  padding: 60px 20px;
+  background-color: white;
+  max-width: 850px;
+  margin: 60px auto;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Gallery */
+.gallery {
+  padding: 50px 20px;
+  background-color: #f9f9f9;
+  text-align: center; /* centers the heading and content */
+  margin-top: 40px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  width: 90%;
+  margin: auto;
+}
+
+.card {
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  filter: brightness(90%);
+  transition: filter 0.3s ease;
+}
+
+.card:hover img {
+  filter: brightness(100%);
+}
+
+.caption {
+  text-align: center;
+  padding: 12px 0;
+  font-weight: 500;
+  color: #0099cc;
+  background-color: #fff;
+}
+
+/* Map */
+.map {
+  padding: 50px 20px;
+  background-color: white;
+  text-align: center;
+}
+
+#map {
+  height: 400px;
+  width: 90%;
+  margin: 20px auto;
+  border-radius: 10px;
+}
+
+/* Contact Section */
+.contact {
+  padding: 80px 20px;
+  background-color: #f4f9fc;
+  text-align: center;
+}
+
+.contact h2 {
+  font-family: 'Playfair Display', serif;
+  color: #0099cc;
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+}
+
+.contact-intro {
+  font-size: 1.1rem;
+  color: #555;
+  max-width: 700px;
+  margin: 0 auto 50px;
+  line-height: 1.6;
+}
+
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.contact-form {
+  flex: 1;
+  min-width: 320px;
+  max-width: 450px;
+  background: white;
+  padding: 35px 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Input + textarea styling */
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px 18px;
+  border: 1.5px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: 'Poppins', sans-serif;
+  resize: none;
+  box-sizing: border-box;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #0099cc;
+  box-shadow: 0 0 6px rgba(0, 153, 204, 0.3);
+  outline: none;
+}
+
+/* 🌟 Centered golden button (like before) */
+.contact-form button {
+  align-self: center;
+  background-color: #ffb400;
+  color: white;
+  border: none;
+  padding: 14px 40px;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(255, 180, 0, 0.5);
+  transition: all 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #e0a000;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(255, 180, 0, 0.6);
+}
+
+/* Contact info aligned left */
+.contact-info {
+  flex: 0.8;
+  min-width: 300px;
+  max-width: 400px;
+  text-align: left;
+  padding-top: 15px;
+}
+
+
+/* Footer */
+footer {
+  background-color: #0099cc;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9rem;
+  margin-top: 40px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  header .container {
+    flex-direction: column;
+  }
+
+  .hero-text h2 {
+    font-size: 2.2rem;
+  }
+
+  .hero-text p {
+    font-size: 0.95rem;
+  }
+
+  .btn {
+    padding: 10px 20px;
+  }
+}
+
+/* 📱 MOBILE RESPONSIVENESS */
+@media (max-width: 1024px) {
+  .gallery-grid {
+    gap: 20px;
+  }
+
+  .gallery h2 {
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .gallery-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 90%;
+    max-width: 400px;
+  }
+
+  .gallery h2 {
+    font-size: 1.5rem;
+  }
+
+  .gallery h2::after {
+    width: 60px;
+  }
+}
+
+@media (max-width: 480px) {
+  .gallery h2 {
+    font-size: 1.3rem;
+  }
+
+  .card {
+    width: 95%;
+  }
+}
+
+/* 📱 Hero Section for Mobile (fixed center text) */
+@media (max-width: 768px) {
+  .hero {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+  }
+
+  .glide__slide img {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    filter: brightness(65%);
+  }
+
+  .hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 1;
+  }
+
+  .hero {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+
+  .glide__slide img {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+  filter: brightness(65%);
+}
+
+ .hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 1;
+}
+
+/* ✅ Fixed Centered Hero Text */
+.hero-text {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  z-index: 3;
+  color: white;
+  padding: 0 25px; /* adds breathing room from both sides */
+  width: 100%;
+  max-width: 600px;
+  margin: auto;
+  box-sizing: border-box;
+  word-wrap: break-word; /* ensures long text wraps */
+  overflow-wrap: break-word;
+}
+
+.hero-text h2 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.hero-text p {
+  font-size: 1rem;
+  margin-bottom: 20px;
+  color: #f3f3f3;
+}
+
+.hero .btn {
+  background-color: #ffb400;
+  color: #fff;
+  font-weight: 600;
+  padding: 12px 28px;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.hero .btn:hover {
+  background-color: #ff9800;
+}
+
+
+  .hero-text h2 {
+    font-size: 2.2rem;
+    margin-bottom: 12px;
+    line-height: 1.3;
+  }
+
+  .hero-text p {
+    font-size: 1rem;
+    margin-bottom: 22px;
+  }
+
+  .hero .btn {
+    background-color: #ffb400;
+    color: #fff;
+    font-weight: 600;
+    padding: 12px 28px;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: background 0.3s ease;
+  }
+
+  .hero .btn:hover {
+    background-color: #ff9800;
+  }
+}
+@media (max-width: 768px) {
+  .hero-text h2 {
+    font-size: 1.8rem;     /* ↓ slightly smaller heading */
+    line-height: 1.2;      /* tighter spacing */
+    margin-bottom: 10px;
+  }
+
+  .hero-text p {
+    font-size: 0.95rem;    /* ↓ smaller subtext */
+    margin-bottom: 20px;
+  }
+
+  .btn {
+    padding: 10px 24px;    /* ↓ slightly smaller button */
+    font-size: 0.95rem;
+  }
+}
+
+

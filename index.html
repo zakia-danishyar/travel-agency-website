@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FreeSoul Travel Agency</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+
+  <!-- Glide -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@glidejs/glide/dist/css/glide.core.min.css" />
+
+  <!-- Lightbox -->
+  <link href="https://cdn.jsdelivr.net/npm/lightbox2@2/dist/css/lightbox.min.css" rel="stylesheet" />
+
+  <!-- Leaflet -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header>
+  <div class="container">
+    <h1 class="logo">FreeSoul</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#gallery">Destinations</a>
+      <a href="#map">Map</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="glide">
+      <div class="glide__track" data-glide-el="track">
+        <ul class="glide__slides">
+          <li class="glide__slide"><img src="images/paris.avif" alt="Paris"></li>
+          <li class="glide__slide"><img src="images/tokyo.avif" alt="Tokyo"></li>
+          <li class="glide__slide"><img src="images/canada.jpg" alt="Canada"></li>
+          <li class="glide__slide"><img src="images/germany.jpg" alt="Germany"></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="hero-overlay"></div>
+    <div class="hero-text" data-aos="fade-up">
+      <h2>Explore the World with Us</h2>
+      <p>Your next unforgettable journey starts here</p>
+      <a href="#gallery" class="btn">Discover Destinations</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about" data-aos="fade-up">
+    <h2>About Us</h2>
+    <p>
+      Welcome to <strong>FreeSoul Travel Agency</strong> — your passport to extraordinary adventures. 
+      We specialize in personalized experiences that connect you with the heart of every destination. 
+      From breathtaking landscapes to cultural treasures, we handle every detail so you can travel effortlessly and confidently. 
+      Whether you dream of romantic escapes, family getaways, or solo adventures, 
+      our mission is to make every moment feel truly unforgettable.
+    </p>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="gallery" data-aos="fade-up">
+    <h2>Popular Destinations</h2>
+    <div class="gallery-grid">
+      <div class="card">
+        <a href="images/paris.avif" data-lightbox="destinations" data-title="Paris, France">
+          <img src="images/paris.avif" alt="Paris">
+        </a>
+        <p class="caption">Paris, France</p>
+      </div>
+      <div class="card">
+        <a href="images/tokyo.avif" data-lightbox="destinations" data-title="Tokyo, Japan">
+          <img src="images/tokyo.avif" alt="Tokyo">
+        </a>
+        <p class="caption">Tokyo, Japan</p>
+      </div>
+      <div class="card">
+        <a href="images/canada.jpg" data-lightbox="destinations" data-title="Toronto, Canada">
+          <img src="images/canada.jpg" alt="Canada">
+        </a>
+        <p class="caption">Toronto, Canada</p>
+      </div>
+      <div class="card">
+        <a href="images/germany.jpg" data-lightbox="destinations" data-title="Berlin, Germany">
+          <img src="images/germany.jpg" alt="Germany">
+        </a>
+        <p class="caption">Berlin, Germany</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP -->
+  <section id="map-section" class="map" data-aos="fade-up">
+    <h2>Find Us</h2>
+    <div id="map"></div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+    <section id="contact" class="contact" data-aos="fade-up">
+    <h2>Contact Us</h2>
+    <p class="contact-intro">
+        Have questions or ready to plan your next adventure?  
+        Get in touch with our travel experts today — we’re here to help you make your dream trip a reality!
+    </p>
+
+    <div class="contact-container">
+        <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+        </form>
+
+        <div class="contact-info">
+        <h3>Get in Touch</h3>
+        <p><strong>Email:</strong> info@freesoultravel.com</p>
+        <p><strong>Phone:</strong> +1 (647) 555-0190</p>
+        <p><strong>Address:</strong> 120 Front Street W, Toronto, ON</p>
+        </div>
+    </div>
+    </section>
+
+
+  <!-- FOOTER -->
+  <footer id="contact">
+    <p>© 2025 FreeSoul Travel Agency | Designed by Zakia Danishyar</p>
+  </footer>
+
+  <!-- JS Libraries -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@glidejs/glide"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lightbox2@2/dist/js/lightbox-plus-jquery.min.js"></script>
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+  <!-- Main JS -->
+  <script src="script.js"></script>
+</body>
+</html>
